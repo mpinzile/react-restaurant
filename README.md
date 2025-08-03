@@ -1,12 +1,40 @@
-# React + Vite
+# ReactJS Restaurant Menu
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive React application built with Vite that allows users to manage a dynamic restaurant menu. Users can add new menu items with names and prices, and see the menu update instantly.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- **Dynamic Menu Management**: Add new items to the menu with a name and price.
+- **Real-time Updates**: The menu list updates immediately when new items are added.
+- **Clean UI**: Black and white minimalist design with modern Inter font.
+- **User-friendly Inputs**: Form fields with validation for adding menu items.
+- **Responsive Layout**: Works well on various screen sizes.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Technology Stack
+
+- React (functional components and hooks)
+- Vite (build tool and dev server)
+- CSS with custom styling using black and white theme and Google Inter font
+
+---
+
+## Purpose
+
+This project serves as a practical demonstration of React’s `useState` hook for state management in functional components. It showcases how to build responsive and interactive UIs with simple state logic.
+
+---
+
+## Future Improvements
+
+- Edit and remove menu items functionality
+- Persist menu data with localStorage or backend integration
+- Add categories and filtering options
+- Animate menu additions and removals for better user experience
+
+---
+
+Feel free to explore the code, suggest improvements, or use this as a starting point for your own React projects!
