@@ -47,9 +47,9 @@ export default function Menu() {
 
             <div className="menu-list-container">
                 <p className="menu-list-title">Our menu</p>
-                <ul className="menu-list">
-                    {menuItemList}
-                </ul>
+                {
+                    (menuItemList.length === 0) ? <p className="menu-list-empty">No menu items at the moment</p>: <ul className="menu-list">{menuItemList}</ul>
+                }
             </div>
         </div>
     );
