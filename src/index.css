@@ -1,0 +1,95 @@
+/* Import Inter font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+/* Global styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #000;
+    color: #fff;
+    margin: 0;
+    padding: 2rem;
+    line-height: 1.6;
+}
+
+/* Container */
+.menu-container {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Headings */
+.menu-heading {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.menu-description {
+    font-size: 1rem;
+    color: #aaa;
+    margin-bottom: 2rem;
+}
+
+/* Form */
+.menu-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.menu-input {
+    background-color: #111;
+    color: #fff;
+    border: 1px solid #333;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.menu-input::placeholder {
+    color: #666;
+}
+
+.menu-button {
+    background-color: #fff;
+    color: #000;
+    font-weight: 600;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.menu-button:hover {
+    background-color: #ccc;
+}
+
+/* Menu List */
+.menu-list-container {
+    text-align: left;
+}
+
+.menu-list-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-item {
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.5rem;
+    background-color: #111;
+    border-left: 4px solid #fff;
+    border-radius: 4px;
+    font-size: 1.1rem;
+}
